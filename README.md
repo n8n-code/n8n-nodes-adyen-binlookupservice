@@ -53,9 +53,13 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| General | Post check if 3d secure is available, Post get a fees cost estimate |
+<details>
+<summary><b>General</b> (2 operations)</summary>
+
+- Post Check if 3D Secure is available
+- Post Get a fees cost estimate
+
+</details>
 
 ---
 

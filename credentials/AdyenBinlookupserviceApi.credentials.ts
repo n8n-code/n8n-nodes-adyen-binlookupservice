@@ -8,7 +8,7 @@ import type {
 export class AdyenBinlookupserviceApi implements ICredentialType {
 	name = 'N8nDevAdyenBinlookupserviceApi';
 
-	displayName = 'adyen-binlookupservice API';
+	displayName = 'Adyen Binlookupservice API';
 
 	icon: Icon = { light: 'file:../nodes/AdyenBinlookupservice/adyen-binlookupservice.svg', dark: 'file:../nodes/AdyenBinlookupservice/adyen-binlookupservice.dark.svg' };
 
@@ -22,7 +22,7 @@ export class AdyenBinlookupserviceApi implements ICredentialType {
 			default: 'https://pal-test.adyen.com/pal/servlet/BinLookup/v54',
 			required: true,
 			placeholder: 'https://pal-test.adyen.com/pal/servlet/BinLookup/v54',
-			description: 'The base URL of your adyen-binlookupservice API server',
+			description: 'The base URL of your Adyen Binlookupservice API server',
 		},
 		{
 			displayName: 'API Key',

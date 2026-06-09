@@ -3,14 +3,14 @@ import { generalDescription } from './resources/general';
 
 export class AdyenBinlookupservice implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'adyen-binlookupservice',
+		displayName: 'Adyen Binlookupservice',
 		name: 'N8nDevAdyenBinlookupservice',
 		icon: { light: 'file:./adyen-binlookupservice.svg', dark: 'file:./adyen-binlookupservice.dark.svg' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'BIN Lookup API provides endpoints for retrieving information, such as cost estimates, and 3D Secure supported version based on a given BIN',
-		defaults: { name: 'adyen-binlookupservice' },
+		description: 'BIN Lookup API retrieves cost estimates and 3D Secure versions for a given BIN.',
+		defaults: { name: 'Adyen Binlookupservice' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],
